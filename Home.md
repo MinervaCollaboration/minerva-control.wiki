@@ -1,3 +1,5 @@
+`This wiki relates to the master branch and is subject to change`
+
 ## Other wiki pages :
 
 * [Files list summary](/MinervaCollaboration/minerva-control/wiki/Files-list-summary)
