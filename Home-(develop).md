@@ -7,8 +7,6 @@
 
 ## Software components
 
-### Minerva North codebase
-
 #### General information
 
 * [Project files](https://github.com/MinervaCollaboration/minerva-control/wikis/project-files), lists and comments on files at the root of the [minerva-control](https://github.com/MinervaCollaboration/minerva-control/tree/develop) repository.
