@@ -1,4 +1,4 @@
-_`This wiki is always subject to change`_
+_`Attention: Some wiki pages are specific to a branch`_
 
 ## Overview
 
