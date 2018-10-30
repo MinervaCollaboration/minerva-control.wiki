@@ -1,6 +1,4 @@
-`This wiki relates to the master branch and is subject to change`
-
-* [Files list summary](/MinervaCollaboration/minerva-control/wiki/Files-list-summary)
+_`This wiki is always subject to change`_
 
 ## Overview
 
